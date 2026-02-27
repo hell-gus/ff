@@ -1,0 +1,113 @@
+
+.header{
+    display:flex;
+    flex-direction: row;
+    /*width: 1920px;*/
+    border-bottom: 0.4px;
+    padding-top: 32px;
+    padding-right: 360px;
+    padding-bottom: 32px;
+    padding-left: 360px;
+    justify-content: space-between;
+}
+
+.logo{
+    padding-bottom: 6px;
+    padding-right: 3px;
+}
+
+
+
+.sections{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.header_button1{
+    
+}
+.header_button2{
+    
+}
+.header_button3{
+    
+}
+
+.sign{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.signin_button{
+
+}
+
+.signout_button{
+
+}
+
+.slider{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 124px;
+    padding-right: 360px;
+    padding-bottom: 120px;
+    padding-left: 360px;
+}
+
+.blueberry{
+    height:550px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+}
+
+.list{
+    display: flex;
+    flex-direction: column;
+    padding-right: 360px;
+    padding-bottom: 120px;
+    padding-left: 360px;
+    gap: 60px;
+}
+
+.text_in_front_of_cards{
+    display: flex;
+    flex-direction: column;
+    width: 800px;
+    gap: 24px;
+    align-items: center;
+    margin: 0 auto;
+    
+}
+
+.list_of_cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+
+    /*гпт сказал надо сбросить ХЗ*/
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.card{
+    display: block;
+    width: 282px;
+    border-radius: 12px;
+}
+
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 32px;
+    padding-right: 360px;
+    padding-bottom: 32px;
+    padding-left: 360px;
+}
